@@ -13,24 +13,24 @@ Git e GitHub
 
 ## Como executar
 
-Clone este repositório:
+1. Clone este repositório:
 
 git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO-CPP.git
 cd SEU-REPOSITORIO-CPP
 
 
-Compile o código-fonte:
+2. Compile o código-fonte:
 
 g++ main.cpp -o media
 
 
-Execute o programa no terminal:
+3. Execute o programa no terminal:
 
-Linux / macOS:
+- Linux / macOS:
 
 ./media
 
 
-Windows (Prompt de Comando / PowerShell):
+- Windows (Prompt de Comando / PowerShell):
 
 media.exe
