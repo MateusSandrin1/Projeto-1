@@ -1,3 +1,6 @@
+<img width="1919" height="1049" alt="image" src="https://github.com/user-attachments/assets/1398b3fc-e9f3-4958-a969-dfaec63c94fa" />
+
+
 ## O que é:
 Programa em linha de comando desenvolvido em C++ que lê o nome e duas notas de um aluno, calcula a média aritmética e informa automaticamente a situação acadêmica (Aprovado, Exame ou Reprovado). O projeto pratica conceitos fundamentais de lógica de programação, funções, estruturas (struct) e entrada/saída padrão.
 
