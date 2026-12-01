@@ -1,0 +1,48 @@
+#include <iostream>
+#include <iomanip>
+#include <string>
+
+using namespace std;
+
+struct Aluno {
+    string nome;
+    double n1;
+    double n2;
+};
+
+double calcularMedia(double n1, double n2) {
+    return (n1 + n2) / 2.0;
+}
+
+string avaliarSituacao(double media) {
+    if (media >= 7.0) {
+        return "Aprovado";
+    } else if (media >= 5.0) {
+        return "Exame";
+    } else {
+        return "Reprovado";
+    }
+}
+
+int main() {
+    Aluno aluno;
+
+    cout << "Nome do aluno: ";
+    getline(cin, aluno.nome);
+
+    cout << "Nota 1: ";
+    cin >> aluno.n1;
+
+    cout << "Nota 2: ";
+    cin >> aluno.n2;
+
+    double media = calcularMedia(aluno.n1, aluno.n2);
+    string situacao = avaliarSituacao(media);
+
+    cout << fixed << setprecision(1);
+    cout << "\nAluno: " << aluno.nome << "\n";
+    cout << "Media: " << media << "\n";
+    cout << "Situacao: " << situacao << "\n";
+
+    return 0;
+}
