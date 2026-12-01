@@ -34,3 +34,6 @@ g++ main.cpp -o media
 - Windows (Prompt de Comando / PowerShell):
 
 media.exe
+
+
+
